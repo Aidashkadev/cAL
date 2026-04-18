@@ -1,13 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: 'Inter', system_ui, sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Орнаментный фон (можно использовать как декоративный элемент) */
+.ornament-bg {
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(166, 124, 82, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, rgba(166, 124, 82, 0.08) 0%, transparent 50%);
+}
+
+/* Красивые карточки в стиле скриншота */
+.card {
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(166, 124, 82, 0.15);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -15px rgba(166, 124, 82, 0.15);
 }
